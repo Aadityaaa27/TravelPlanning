@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thailand Tour Packages — GoYourTrip</title>
+<link rel="icon" href="/resources/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="resources/css/theme.css">
+<link rel="stylesheet" href="resources/css/package-home.css">
+<link rel="stylesheet" href="resources/css/package-listing.css">
+<style>
+  :root{
+    --ink:#071F52; --ink-2:#0A2760;
+    --yellow-green:#E11B2A; --lime:#E11B2A; --teal:#0A2F7A; --deep-teal:#071F52;
+    --gradient: linear-gradient(90deg, #E11B2A 0%, #0A2F7A 100%);
+    --gradient-diag: linear-gradient(135deg, #071F52 0%, #0A2F7A 50%, #E11B2A 100%);
+    --gradient-dark: linear-gradient(135deg, #071F52 0%, #0A2760 55%, #0A2F7A 100%);
+    --text-dark:#0F172A; --text-muted:#64748B; --line:#E2E8F0;
+    --tint-bg: #F0F4FD;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;font-family:'Manrope','Inter',sans-serif;color:var(--text-dark);background:#fff;}
+  h1,h2,h3,h4,.brand{font-family:'Poppins',sans-serif;}
+  a{text-decoration:none;color:inherit;}
+  img{max-width:100%;display:block;}
+  .container{max-width:1240px;margin:0 auto;padding:0 32px;}
+  .eyebrow-pill{
+    display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;letter-spacing:.3px;
+    background:rgba(10,47,122,.12);color:var(--deep-teal);border:1px solid rgba(10,47,122,.3);
+    padding:5px 12px;border-radius:999px;
+  }
+
+  /* ---------------- HEADER ---------------- */
+  header{background:var(--ink);display:flex;align-items:center;justify-content:space-between;padding:16px 40px;position:sticky;top:0;z-index:60;}
+  .brand{font-weight:800;font-size:21px;background:var(--gradient);-webkit-background-clip:text;background-clip:text;color:transparent;}
+  nav{display:flex;gap:30px;}
+  nav a{position:relative;color:#CFEAE1;font-size:14px;font-weight:500;opacity:.85;display:inline-flex;align-items:center;gap:5px;transition:opacity .2s,color .2s;}
+  nav a i{font-size:10px;}
+  nav a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:2px;border-radius:2px;background:var(--gradient);transition:width .25s ease;}
+  nav a:hover{opacity:1;color:#fff;}
+  nav a:hover::after{width:100%;}
+  .btn-quote{
+    background:var(--gradient);color:var(--ink);font-weight:700;font-size:13.5px;
+    padding:10px 20px;border-radius:999px;transition:transform .2s ease, box-shadow .2s ease, filter .2s ease;
+  }
+  .btn-quote:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,184,151,.35);filter:brightness(1.06);}
+
+  /* ---------------- HERO ---------------- */
+  .hero{max-width:1240px;margin:28px auto 0;padding:0 32px;}
+  .hero-image{
+    position:relative;border-radius:20px;overflow:hidden;height:420px;
+    box-shadow:0 24px 50px rgba(10,20,17,.18);
+  }
+  .hero-image img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease;}
+  .hero-image:hover img{transform:scale(1.04);}
+  .hero-image::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(0deg, rgba(6,10,9,.85) 0%, rgba(6,10,9,.35) 45%, transparent 70%);
+  }
+  .hero-content{position:absolute;left:36px;right:36px;bottom:30px;color:#fff;z-index:2;}
+  .hero-tags{display:flex;gap:10px;align-items:center;margin-bottom:14px;}
+  .tag-trending{
+    display:inline-flex;align-items:center;gap:6px;background:var(--gradient);color:var(--ink);
+    font-size:11.5px;font-weight:700;padding:5px 12px;border-radius:999px;
+  }
+  .tag-rating{color:#EFEFEF;font-size:12.5px;font-weight:600;display:flex;align-items:center;gap:5px;}
+  .tag-rating i{color:var(--yellow-green);}
+  .hero-content h1{font-size:44px;font-weight:700;margin:0 0 18px;}
+  .btn-callback{
+    display:inline-flex;align-items:center;gap:9px;background:#fff;color:var(--ink);
+    font-weight:700;font-size:13.8px;padding:12px 22px;border-radius:10px;border:none;cursor:pointer;
+    transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+  }
+  .btn-callback:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(0,0,0,.25);background:var(--gradient);}
+
+  /* ---------------- INTRO TEXT ---------------- */
+  .intro{max-width:1240px;margin:26px auto 0;padding:0 32px;}
+  .intro h3{font-size:16.5px;margin:0 0 8px;}
+  .intro p{font-size:13.8px;color:var(--text-muted);line-height:1.7;margin:0;}
+  .intro .read-more{color:var(--deep-teal);font-weight:700;font-size:13px;white-space:nowrap;transition:color .2s ease;}
+  .intro .read-more:hover{color:var(--ink);}
+
+  /* ---------------- PACKAGES SECTION ---------------- */
+  .packages-section{background:var(--tint-bg);margin-top:26px;padding:36px 0 44px;}
+  .package-grid{display:grid;grid-template-columns:repeat(3, 1fr);gap:22px;align-items:start;}
+  .package-grid .callback-cta{grid-column:1 / -1;}
+  .package-card{
+    background:#fff;border-radius:20px;overflow:hidden;
+    box-shadow:0 14px 34px rgba(10,20,17,.10);border:1px solid var(--line);
+    transition:transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+    .package-card:hover{transform:translateY(-6px);box-shadow:0 28px 54px rgba(7,31,82,.15);border-color:rgba(10,47,122,.3);}
+  .package-card .p-image{position:relative;overflow:hidden;height:340px;}
+  .package-card .p-image img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease;}
+  .package-card:hover .p-image img{transform:scale(1.07);}
+  .package-card .p-image::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg, rgba(0,0,0,0) 55%, rgba(6,10,9,.55) 100%);
+    opacity:0;transition:opacity .35s ease;
+  }
+  .package-card:hover .p-image::after{opacity:1;}
+  .p-badge{
+    position:absolute;top:18px;left:18px;z-index:2;
+    display:inline-flex;align-items:center;gap:6px;background:var(--gradient);color:#fff;
+    font-size:11.5px;font-weight:800;padding:6px 14px;border-radius:999px;
+    box-shadow:0 8px 18px rgba(225,27,42,.35);
+  }
+  .p-content{padding:22px 26px 20px;}
+  .p-info h4{font-size:19px;margin:0 0 10px;line-height:1.3;color:#071F52;}
+  .p-nights{font-size:13px;color:var(--text-dark);margin-bottom:13px;}
+  .p-nights b{font-weight:700;}
+  .p-nights .city-sep{color:var(--deep-teal);font-weight:700;margin:0 4px;}
+  .p-nights .more-cities{color:var(--deep-teal);font-weight:700;}
+  .p-features{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:0;}
+  .p-features span{font-size:12.5px;color:var(--text-dark);font-weight:600;display:inline-flex;align-items:center;gap:5px;}
+  .p-features i.fa-check{color:#0A2F7A;}
+  .p-features i.fa-star{color:#FFD166;font-size:10px;}
+  .p-bottom-row{
+    display:flex;align-items:center;justify-content:space-between;gap:14px;
+    margin-top:18px;padding-top:16px;border-top:1px solid var(--line);
+  }
+  .p-price-block{text-align:left;}
+  .p-price-block .price{
+    font-size:22px;font-weight:800;margin-bottom:2px;
+    color:#E11B2A;
+  }
+  .p-price-block .per{font-size:11.5px;color:var(--text-muted);}
+  .btn-view{
+    display:inline-flex;align-items:center;gap:8px;flex:none;
+    background:linear-gradient(135deg, #0A2F7A 0%, #071F52 100%);color:#fff;font-weight:700;font-size:13px;
+    padding:11px 20px;border-radius:11px;white-space:nowrap;border:none;cursor:pointer;
+    transition:transform .25s ease, box-shadow .25s ease, filter .25s ease, gap .25s ease;
+  }
+  .btn-view:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(225,27,42,.35);background:#E11B2A;gap:11px;}
+  .p-highlight{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    background:var(--tint-bg);padding:14px 28px;border-top:1px solid var(--line);
+  }
+  .p-highlight .h-item{font-size:13px;color:var(--text-dark);display:flex;align-items:center;gap:8px;font-weight:500;}
+  .p-highlight .h-item i{color:var(--deep-teal);font-size:7px;}
+  .p-highlight .h-more{
+    font-size:12.8px;font-weight:700;color:var(--deep-teal);border-bottom:1.5px solid transparent;
+    transition:border-color .2s ease, color .2s ease;
+  }
+  .p-highlight .h-more:hover{border-color:var(--deep-teal);color:var(--ink);}
+
+  /* ---------------- CALLBACK CTA ---------------- */
+  .callback-cta{
+    background:var(--gradient-dark);border-radius:18px;padding:30px 32px;margin:26px 0;color:#fff;
+    display:flex;align-items:center;gap:26px;flex-wrap:wrap;position:relative;overflow:hidden;
+  }
+  .callback-cta::after{content:"";position:absolute;top:-40px;right:-40px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle, rgba(225,27,42,.25), transparent 70%);}
+  .callback-text{flex:1;min-width:220px;position:relative;}
+  .callback-text h4{margin:0 0 6px;font-size:17px;}
+  .callback-text p{margin:0;font-size:13px;color:#CBD5E1;}
+  .callback-form{display:flex;gap:10px;flex-wrap:wrap;position:relative;flex:2;min-width:340px;}
+  .callback-form input{
+    border:1.5px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#fff;
+    border-radius:9px;padding:11px 14px;font-size:13px;flex:1;min-width:110px;
+    transition:border-color .2s ease, background .2s ease;
+  }
+  .callback-form input::placeholder{color:#CBD5E1;}
+  .callback-form input:focus{outline:none;border-color:#E11B2A;background:rgba(255,255,255,.1);}
+  .callback-form .code-input{max-width:64px;flex:none;}
+  .btn-getcallback{
+    background:#E11B2A;color:#fff;font-weight:700;font-size:13.5px;
+    padding:11px 22px;border-radius:9px;border:none;cursor:pointer;white-space:nowrap;
+    transition:transform .2s ease, box-shadow .2s ease, filter .2s ease;
+  }
+  .btn-getcallback:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(225,27,42,.35);filter:brightness(1.05);}
+
+  /* ---------------- PAGINATION ---------------- */
+  .pagination{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:18px;}
+  .pagination button{
+    width:34px;height:34px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--text-dark);
+    font-size:13px;font-weight:600;cursor:pointer;transition:all .2s ease;
+  }
+  .pagination button.active{background:#E11B2A;color:#fff;border-color:transparent;}
+  .pagination button:hover:not(.active){border-color:#0A2F7A;color:#0A2F7A;transform:translateY(-2px);}
+  .pagination .arrow{background:transparent;border:none;color:var(--text-muted);}
+  .pagination .arrow:hover{color:#0A2F7A;transform:translateY(-2px);}
+
+  /* ---------------- ALSO VIEWED ---------------- */
+  .also-viewed{max-width:1080px;margin:34px auto;padding:0 32px;}
+  .also-viewed-box{
+    display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;
+    border:1.5px solid rgba(10,47,122,.2);border-radius:14px;padding:18px 26px;
+    box-shadow:0 0 0 6px rgba(10,47,122,.04);font-size:13.5px;font-weight:600;
+  }
+  .chip{
+    display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:999px;
+    padding:7px 16px;font-weight:700;font-size:13px;color:var(--text-dark);
+    transition:border-color .2s ease, background .2s ease, transform .2s ease;
+  }
+  .chip:hover{border-color:#0A2F7A;background:rgba(10,47,122,.06);transform:translateY(-2px);}
+  .chip i{color:var(--deep-teal);}
+
+  /* ---------------- REVIEWS ---------------- */
+  .reviews-section{background:#F7F8FA;padding:48px 0;}
+  .reviews-section h3{font-size:19px;margin:0 0 22px;}
+  .review-item{display:flex;gap:16px;padding:20px 0;border-bottom:1px solid var(--line);}
+  .review-item:last-of-type{border-bottom:none;}
+  .review-avatar{
+    width:44px;height:44px;border-radius:50%;object-fit:cover;flex:none;
+  }
+  .review-avatar-fallback{
+    width:44px;height:44px;border-radius:50%;flex:none;background:var(--gradient-diag);
+    display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:16px;
+  }
+  .review-body h5{margin:0 0 4px;font-size:14.5px;color:#071F52;}
+  .review-meta{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--text-muted);margin-bottom:8px;}
+  .review-meta .stars i{color:#FFD166;font-size:11px;}
+  .review-body p{margin:0;font-size:13.3px;color:var(--text-dark);line-height:1.6;}
+  .review-body p a{color:var(--deep-teal);font-weight:700;}
+  .btn-seemore{
+    display:block;margin:26px auto 0;width:fit-content;background:transparent;color:#0A2F7A;
+    border:1.5px solid #0A2F7A;font-weight:700;font-size:13.5px;padding:11px 26px;border-radius:999px;
+    transition:background .2s ease, color .2s ease;cursor:pointer;
+  }
+  .btn-seemore:hover{background:#E11B2A;border-color:transparent;color:#fff;}
+
+  /* ---------------- FAQ ---------------- */
+  .faq-section{padding:48px 0;max-width:900px;margin:0 auto;}
+  .faq-section h3{font-size:19px;margin:0 0 20px;padding:0 32px;color:#071F52;}
+  details{border-bottom:1px solid var(--line);padding:16px 32px;}
+  summary{
+    cursor:pointer;font-weight:700;font-size:14.5px;list-style:none;display:flex;
+    justify-content:space-between;align-items:center;color:var(--text-dark);
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"\002B";font-size:18px;color:#0A2F7A;transition:transform .25s ease;}
+  details[open] summary::after{content:"\2212";}
+  details p{font-size:13.5px;color:var(--text-muted);line-height:1.7;margin:12px 0 4px;}
+  details a{color:var(--deep-teal);font-weight:700;}
+
+  /* ---------------- FOOTER LINK DIRECTORY ---------------- */
+  .link-directory{background:var(--tint-bg);padding:44px 0;}
+  .link-directory .container{display:flex;flex-direction:column;gap:26px;}
+  .link-group h6{font-size:14px;margin:0 0 14px;color:#071F52;font-weight:700;}
+  .link-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px 24px;}
+  .link-grid a{font-size:13px;color:#0A2F7A;font-weight:600;transition:color .2s ease, padding-left .2s ease;}
+  .link-grid a:hover{color:#E11B2A;padding-left:4px;}
+  .link-divider{border:none;border-top:1px solid rgba(10,47,122,.15);margin:4px 0;};}
+
+  /* ---------------- HERO (full-bleed overlay header) ---------------- */
+  .hero-wrap{position:relative;height:640px;overflow:hidden;}
+  .hero-wrap img{width:100%;height:100%;object-fit:cover;}
+  .hero-wrap::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg, rgba(6,10,9,.65) 0%, rgba(6,10,9,.05) 28%, rgba(6,10,9,0) 55%);
+  }
+  .hero-header{
+    position:absolute;top:0;left:0;right:0;z-index:5;
+    display:flex;align-items:center;justify-content:space-between;padding:22px 44px;
+  }
+  .hero-header .brand{
+    background:var(--gradient);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800;font-size:22px;
+  }
+  .hero-header nav{display:flex;gap:30px;align-items:center;}
+  .hero-header nav a{color:#fff;font-size:14px;font-weight:600;opacity:.92;display:inline-flex;align-items:center;gap:6px;transition:opacity .2s;}
+  .hero-header nav a:hover{opacity:1;color:var(--yellow-green);}
+  .btn-login{
+    border:1.5px solid rgba(255,255,255,.55);color:#fff;font-weight:700;font-size:13.5px;
+    padding:9px 20px;border-radius:999px;transition:background .2s ease, border-color .2s ease;
+  }
+  .btn-login:hover{background:rgba(255,255,255,.12);border-color:#fff;}
+  .menu-icon{
+    width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:14px;cursor:pointer;
+    transition:background .2s ease;
+  }
+  .menu-icon:hover{background:rgba(255,255,255,.22);}
+
+  .ribbon-badge{
+    position:absolute;top:0;right:56px;z-index:5;
+    background:var(--gradient);color:#fff;
+    padding:16px 18px 26px;width:110px;text-align:center;font-size:12.5px;font-weight:800;line-height:1.35;
+    clip-path:polygon(0 0,100% 0,100% 88%,50% 100%,0 88%);
+    box-shadow:0 10px 22px rgba(225,27,42,.3);
+    transition:transform .25s ease;
+  }
+  .ribbon-badge:hover{transform:translateY(3px);}
+  .ribbon-badge i{display:block;margin-top:6px;font-size:15px;color:#fff;}
+
+  .hero-cta-strip{
+    display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;
+    max-width:1240px;margin:0 auto;padding:28px 32px;
+  }
+  .hero-cta-strip h2{font-size:23px;margin:0 0 8px;color:#071F52;font-weight:700;}
+  .hero-cta-strip p{font-size:13.8px;color:var(--text-muted);margin:0;}
+  .btn-contact{
+    display:inline-flex;align-items:center;gap:9px;background:var(--gradient);color:#fff;
+    font-weight:800;font-size:14.5px;padding:13px 26px;border-radius:11px;border:none;cursor:pointer;
+    transition:transform .25s ease, box-shadow .25s ease, filter .25s ease, gap .25s ease;white-space:nowrap;
+  }
+  .btn-contact:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(225,27,42,.4);filter:brightness(1.05);gap:12px;}
+
+  .stats-bar{background:var(--ink);color:#fff;}
+  .stats-bar-inner{
+    max-width:1240px;margin:0 auto;padding:22px 32px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;
+  }
+  .stats-left{display:flex;gap:44px;flex-wrap:wrap;}
+  .stat-label{font-size:11px;font-weight:700;letter-spacing:.5px;color:var(--yellow-green);margin-bottom:4px;text-transform:uppercase;}
+  .stat-value{font-size:16px;font-weight:700;color:#fff;}
+  .stats-right{text-align:right;}
+  .stats-right .stat-label{text-align:right;}
+  .stars-inline i{color:var(--yellow-green);font-size:14px;margin-right:2px;}
+  .stars-inline span{font-size:14.5px;font-weight:600;color:#fff;margin-left:6px;}
+
+  .breadcrumb{
+    max-width:1240px;margin:0 auto;padding:18px 32px;font-size:13px;color:var(--text-muted);
+    display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:var(--tint-bg);
+  }
+  .breadcrumb a{color:var(--text-muted);font-weight:600;transition:color .2s ease;}
+  .breadcrumb a:hover{color:var(--deep-teal);}
+  .breadcrumb .current{color:var(--deep-teal);font-weight:700;}
+  .breadcrumb i{font-size:10px;color:#B7C4BF;}
+
+  @media(max-width:900px){
+    .hero-header nav, .stats-left{display:none;}
+    .package-card{grid-template-columns:1fr;}
+    .p-price{border-left:none;border-top:1px solid var(--line);align-items:flex-start;flex-direction:row;justify-content:space-between;}
+    .link-grid{grid-template-columns:repeat(2,1fr);}
+    .hero-wrap{height:420px;}
+    .ribbon-badge{right:20px;width:88px;font-size:11px;padding:12px 12px 20px;}
+  }
+
+</style>
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <a href="home-page.html" class="brand">
+    <img src="resources/images/package/logo.png" alt="GoYourTrip">
+  </a>
+
+  <nav class="main-nav">
+    <div class="nav-item">
+      <a href="#">Domestic Packages <span class="caret"></span></a>
+      <div class="mega">
+        <div class="mega-eyebrow"><span class="dot"></span>Domestic Packages</div>
+        <a class="mega-link" href="city-page.html">Manali Tour Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="city-page.html">Kashmir Tour Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="city-page.html">Kerala Tour Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="city-page.html">Andaman Tour Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="city-page.html">Himachal Tour Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="city-page.html">Meghalaya Tour Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="city-page.html">Sikkim Tour Package <span class="arrow">→</span></a>
+      </div>
+    </div>
+
+    <div class="nav-item">
+      <a href="#">International Packages <span class="caret"></span></a>
+      <div class="mega">
+        <div class="mega-eyebrow"><span class="dot"></span>International Packages</div>
+        <a class="mega-link" href="package-listing.html">Dubai Tour Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="package-listing.html">Singapore Tour Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="package-listing.html">Thailand Tour Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="package-listing.html">Vietnam Tour Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="package-listing.html">Bali Tour Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="package-listing.html">Malaysia Tour Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="package-listing.html">Switzerland Tour Package <span class="arrow">→</span></a>
+      </div>
+    </div>
+
+    <div class="nav-item">
+      <a href="#">Honeymoon Getaways <span class="caret"></span></a>
+      <div class="mega">
+        <div class="mega-eyebrow"><span class="dot"></span>Honeymoon Getaways</div>
+        <a class="mega-link" href="package-listing.html">Dubai Honeymoon Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="package-listing.html">Kerala Honeymoon Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="package-listing.html">Thailand Honeymoon Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="package-listing.html">Himachal Honeymoon Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="package-listing.html">Bali Honeymoon Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="package-listing.html">Manali Honeymoon Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="package-listing.html">Meghalaya Honeymoon Package <span class="arrow">→</span></a>
+      </div>
+    </div>
+
+    <div class="nav-item">
+      <a href="#">Best for Families <span class="caret"></span></a>
+      <div class="mega">
+        <div class="mega-eyebrow"><span class="dot"></span>Best for Families' Love</div>
+        <a class="mega-link" href="package-listing.html">Dubai Family Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="package-listing.html">Kerala Family Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="package-listing.html">Thailand Family Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="package-listing.html">Rajasthan Family Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="package-listing.html">Vietnam Family Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="package-listing.html">Sikkim Family Package <span class="arrow">→</span></a>
+        <a class="mega-link" href="package-listing.html">Sri Lanka Family Package <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="header-actions">
+    <a href="javascript:void(0)" class="call-cta" id="quoteBtn">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        <span class="lbl"><span>Get free quote</span></span>
+    </a>
+    <button class="burger" id="burgerBtn" aria-label="Open menu"></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-top">
+    <div class="brand"><img src="resources/images/package/logo.png" alt="GoYourTrip.com"></div>
+    <button class="mobile-close" id="mobileCloseBtn">✕</button>
+  </div>
+
+  <details class="m-group">
+    <summary>Domestic Packages</summary>
+    <a href="city-page.html">Manali Tour Package</a>
+    <a href="city-page.html">Kashmir Tour Package</a>
+    <a href="city-page.html">Kerala Tour Package</a>
+    <a href="city-page.html">Andaman Tour Package</a>
+    <a href="city-page.html">Himachal Tour Package</a>
+  </details>
+
+  <details class="m-group">
+    <summary>International Packages</summary>
+    <a href="package-listing.html">Dubai Tour Package</a>
+    <a href="package-listing.html">Singapore Tour Package</a>
+    <a href="package-listing.html">Thailand Tour Package</a>
+    <a href="package-listing.html">Vietnam Tour Package</a>
+    <a href="package-listing.html">Bali Tour Package</a>
+  </details>
+
+  <details class="m-group">
+    <summary>Honeymoon Getaways</summary>
+    <a href="package-listing.html">Dubai Honeymoon Package</a>
+    <a href="package-listing.html">Kerala Honeymoon Package</a>
+    <a href="package-listing.html">Thailand Honeymoon Package</a>
+    <a href="package-listing.html">Himachal Honeymoon Package</a>
+  </details>
+
+  <details class="m-group">
+    <summary>Best for Families</summary>
+    <a href="package-listing.html">Dubai Family Package</a>
+    <a href="package-listing.html">Kerala Family Package</a>
+    <a href="package-listing.html">Thailand Family Package</a>
+  </details>
+
+  <a href="javascript:void(0)" class="m-cta quote-trigger">📞 Get free quote</a>
+</div>
+
+<div class="hero-wrap">
+  <img src="resources/images/package-listing/main-bnnr.webp" alt="Thailand Tour Packages">
+  <div class="ribbon-badge">Best Holiday Brand in India <i class="fa-solid fa-trophy"></i></div>
+
+  <div class="hero-content">
+    <h1>Thailand Tour Packages</h1>
+    <div class="hero-tags">
+      <span class="tag-trending"><i class="fa-solid fa-fire"></i> TRENDING</span>
+      <span class="tag-rating"><i class="fa-solid fa-star"></i> 5 (282 REVIEWS)</span>
+    </div>
+    <button class="btn-callback quote-trigger"><i class="fa-solid fa-phone"></i> Request Callback!</button>
+  </div>
+</div>
+
+<!-- <div class="hero-cta-strip">
+  <div>
+    <h2>Create Your Next Dream Holiday</h2>
+    <p>Our destination experts can help curate an itinerary exactly for you. Free to connect over a call?</p>
+  </div>
+  <button class="btn-contact"><i class="fa-solid fa-phone"></i> Contact Us</button>
+</div> -->
+
+<div class="stats-bar">
+  <div class="stats-bar-inner">
+    <div class="stats-left">
+      <div><div class="stat-label">Ideal Duration</div><div class="stat-value">8 – 10 Days</div></div>
+      <div><div class="stat-label">Starting Price</div><div class="stat-value">₹1,11,043</div></div>
+    </div>
+    <div class="stats-right">
+      <div class="stat-label">Our Expertise</div>
+      <div class="stars-inline"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star-half-stroke"></i><span>4.6 from 8,250 reviews</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="breadcrumb">
+  <a href="#">Home</a><i class="fa-solid fa-chevron-right"></i>
+  <a href="#">Packages</a><i class="fa-solid fa-chevron-right"></i>
+  <a href="#">Asia</a><i class="fa-solid fa-chevron-right"></i>
+  <span class="current">Thailand Tour Packages</span>
+</div>
+
+<div class="intro">
+  <h3>Thailand Tour Packages from India | Starting ₹21,000 Per Person</h3>
+  <p>
+    Planning a Thailand trip from India? You're closer than you think. Bangkok is just 3 to 4 hours by air from Delhi, Mumbai, or Bengaluru.
+    GoYourTrip's Thailand tour packages from India start from ₹21,000 per person for 3 nights, covering your hotel stays, airport transfers, and top sightseeing experiences. Whether you want a 5-night budget getaway, a 7-night island escape, or a fully customized itinerary — our travel experts handle every detail so you can simply enjoy the journey.
+    <a href="#" class="read-more">Read more ⌄</a>
+  </p>
+</div>
+
+<div class="packages-section">
+  <div class="container">
+  <div class="package-grid">
+
+    <div class="package-card">
+      <div class="p-image">
+        <span class="p-badge"><i class="fa-solid fa-star"></i> Bestseller</span>
+        <img src="https://picsum.photos/seed/santorini1/1000/700" alt="Blissful 5 Nights Santorini Packages">
+      </div>
+      <div class="p-content">
+          <div class="p-info"><h4>Blissful 5 Nights Santorini Packages</h4>
+          <div class="p-nights">5 nights: <b>Santorini (5N)</b></div>
+          <div class="p-features">
+            <span><i class="fa-solid fa-check"></i>4 <i class="fa-solid fa-star"></i> Hotels</span>
+            <span><i class="fa-solid fa-check"></i>5 Activities</span>
+            <span><i class="fa-solid fa-check"></i>Shared Transfer</span>
+            <span><i class="fa-solid fa-check"></i>24&times;7 Concierge</span>
+          </div></div>
+          <div class="p-bottom-row">
+            <div class="p-price-block"><div class="price">&#8377;40,942</div><div class="per">5 nights / person</div></div>
+            <a href="package-detail.html" class="btn-view">View Details <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      <div class="p-highlight">
+        <span class="h-item"><i class="fa-solid fa-circle"></i>Visit Wine Museum</span>
+        <a href="#" class="h-more">+4 more</a>
+      </div>
+    </div>
+
+    <div class="package-card">
+      <div class="p-image">
+        <span class="p-badge"><i class="fa-solid fa-star"></i> Popular</span>
+        <img src="https://picsum.photos/seed/athens1/1000/700" alt="Classic Greece Tour Packages">
+      </div>
+      <div class="p-content">
+          <div class="p-info"><h4>Classic Greece Tour Packages</h4>
+          <div class="p-nights">6 nights: <b>Athens (2N)</b> <span class='city-sep'>&rsaquo;</span> <b>Mykonos (2N)</b> <span class='more-cities'>+1 Cities</span></div>
+          <div class="p-features">
+            <span><i class="fa-solid fa-check"></i>4 <i class="fa-solid fa-star"></i> Hotels</span>
+            <span><i class="fa-solid fa-check"></i>5 Activities</span>
+            <span><i class="fa-solid fa-check"></i>Shared Transfer</span>
+            <span><i class="fa-solid fa-check"></i>24&times;7 Concierge</span>
+          </div></div>
+          <div class="p-bottom-row">
+            <div class="p-price-block"><div class="price">&#8377;43,560</div><div class="per">6 nights / person</div></div>
+            <a href="package-detail.html" class="btn-view">View Details <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      <div class="p-highlight">
+        <span class="h-item"><i class="fa-solid fa-circle"></i>Visit Syntagma Square</span>
+        <a href="#" class="h-more">+5 more</a>
+      </div>
+    </div>
+
+    <div class="package-card">
+      <div class="p-image">
+        <span class="p-badge"><i class="fa-solid fa-star"></i> Trending</span>
+        <img src="https://picsum.photos/seed/mykonos1/1000/700" alt="Island Hopping Mykonos & Paros">
+      </div>
+      <div class="p-content">
+          <div class="p-info"><h4>Island Hopping Mykonos & Paros</h4>
+          <div class="p-nights">7 nights: <b>Mykonos (3N)</b> <span class='city-sep'>&rsaquo;</span> <b>Paros (4N)</b></div>
+          <div class="p-features">
+            <span><i class="fa-solid fa-check"></i>4 <i class="fa-solid fa-star"></i> Hotels</span>
+            <span><i class="fa-solid fa-check"></i>5 Activities</span>
+            <span><i class="fa-solid fa-check"></i>Shared Transfer</span>
+            <span><i class="fa-solid fa-check"></i>24&times;7 Concierge</span>
+          </div></div>
+          <div class="p-bottom-row">
+            <div class="p-price-block"><div class="price">&#8377;52,180</div><div class="per">7 nights / person</div></div>
+            <a href="package-detail.html" class="btn-view">View Details <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      <div class="p-highlight">
+        <span class="h-item"><i class="fa-solid fa-circle"></i>Sunset Cruise Included</span>
+        <a href="#" class="h-more">+3 more</a>
+      </div>
+    </div>
+
+    <div class="callback-cta">
+      <div class="callback-text">
+        <h4>Not Sure Where To Travel?</h4>
+        <p>Talk to our travel experts and get a package based on your personal preferences.</p>
+      </div>
+      <div class="callback-form">
+        <input type="text" placeholder="Given Name">
+        <input type="email" placeholder="Email Address">
+        <input type="text" class="code-input" value="+91">
+        <input type="tel" placeholder="Mobile">
+        <button class="btn-getcallback">Get Callback</button>
+      </div>
+    </div>
+
+    <div class="package-card">
+      <div class="p-image">
+        <span class="p-badge"><i class="fa-solid fa-star"></i> Best Value</span>
+        <img src="https://picsum.photos/seed/crete1/1000/700" alt="Complete Crete Explorer Package">
+      </div>
+      <div class="p-content">
+          <div class="p-info"><h4>Complete Crete Explorer Package</h4>
+          <div class="p-nights">6 nights: <b>Heraklion (3N)</b> <span class='city-sep'>&rsaquo;</span> <b>Chania (3N)</b></div>
+          <div class="p-features">
+            <span><i class="fa-solid fa-check"></i>4 <i class="fa-solid fa-star"></i> Hotels</span>
+            <span><i class="fa-solid fa-check"></i>5 Activities</span>
+            <span><i class="fa-solid fa-check"></i>Shared Transfer</span>
+            <span><i class="fa-solid fa-check"></i>24&times;7 Concierge</span>
+          </div></div>
+          <div class="p-bottom-row">
+            <div class="p-price-block"><div class="price">&#8377;38,750</div><div class="per">6 nights / person</div></div>
+            <a href="package-detail.html" class="btn-view">View Details <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      <div class="p-highlight">
+        <span class="h-item"><i class="fa-solid fa-circle"></i>Knossos Palace Tour</span>
+        <a href="#" class="h-more">+6 more</a>
+      </div>
+    </div>
+
+    <div class="package-card">
+      <div class="p-image">
+        <span class="p-badge"><i class="fa-solid fa-star"></i> Editor's Pick</span>
+        <img src="https://picsum.photos/seed/rhodes1/1000/700" alt="Rhodes Island Escape">
+      </div>
+      <div class="p-content">
+          <div class="p-info"><h4>Rhodes Island Escape</h4>
+          <div class="p-nights">5 nights: <b>Rhodes Town (5N)</b></div>
+          <div class="p-features">
+            <span><i class="fa-solid fa-check"></i>4 <i class="fa-solid fa-star"></i> Hotels</span>
+            <span><i class="fa-solid fa-check"></i>4 Activities</span>
+            <span><i class="fa-solid fa-check"></i>Shared Transfer</span>
+            <span><i class="fa-solid fa-check"></i>24&times;7 Concierge</span>
+          </div></div>
+          <div class="p-bottom-row">
+            <div class="p-price-block"><div class="price">&#8377;36,290</div><div class="per">5 nights / person</div></div>
+            <a href="package-detail.html" class="btn-view">View Details <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      <div class="p-highlight">
+        <span class="h-item"><i class="fa-solid fa-circle"></i>Medieval Old Town Walk</span>
+        <a href="#" class="h-more">+3 more</a>
+      </div>
+    </div>
+
+    <div class="package-card">
+      <div class="p-image">
+        <span class="p-badge"><i class="fa-solid fa-star"></i> Luxury</span>
+        <img src="https://picsum.photos/seed/corfu1/1000/700" alt="Corfu & Ionian Islands">
+      </div>
+      <div class="p-content">
+          <div class="p-info"><h4>Corfu & Ionian Islands</h4>
+          <div class="p-nights">6 nights: <b>Corfu (4N)</b> <span class='city-sep'>&rsaquo;</span> <b>Paxos (2N)</b></div>
+          <div class="p-features">
+            <span><i class="fa-solid fa-check"></i>5 <i class="fa-solid fa-star"></i> Hotels</span>
+            <span><i class="fa-solid fa-check"></i>6 Activities</span>
+            <span><i class="fa-solid fa-check"></i>Shared Transfer</span>
+            <span><i class="fa-solid fa-check"></i>24&times;7 Concierge</span>
+          </div></div>
+          <div class="p-bottom-row">
+            <div class="p-price-block"><div class="price">&#8377;61,430</div><div class="per">6 nights / person</div></div>
+            <a href="#" class="btn-view">Customize <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      <div class="p-highlight">
+        <span class="h-item"><i class="fa-solid fa-circle"></i>Blue Lagoon Boat Trip</span>
+        <a href="#" class="h-more">+5 more</a>
+      </div>
+    </div>
+
+  </div>
+
+    <div class="pagination">
+      <button class="arrow"><i class="fa-solid fa-angles-left"></i></button>
+      <button class="active">1</button>
+      <button>2</button>
+      <button>3</button>
+      <button>4</button>
+      <button class="arrow"><i class="fa-solid fa-angles-right"></i></button>
+    </div>
+
+  </div>
+</div>
+
+<div class="also-viewed">
+  <div class="also-viewed-box">
+    <span>People who viewed Thailand also viewed:</span>
+    <a href="#" class="chip"><i class="fa-solid fa-location-dot"></i>Vietnam ›</a>
+    <a href="#" class="chip"><i class="fa-solid fa-location-dot"></i>Dubai ›</a>
+  </div>
+</div>
+
+<div class="reviews-section">
+  <div class="container">
+    <h3>Reviews from Thailand travellers</h3>
+
+    <div class="review-item">
+      <img class="review-avatar" src="https://picsum.photos/seed/reviewer1/100/100" alt="">
+      <div class="review-body">
+        <h5>Prabakaran Thodithot Sembiyan</h5>
+        <div class="review-meta"><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span> Reviewed on: 20 Apr 2026</div>
+        <p>Had an amazing experience with GoYourTrip for our Thailand trip. Right from planning to execution, everything was handled seamlessly. A big thanks to Kamali for putting together a well-balanced itinerary that perfectly covered all key places without feeling rushed. <a href="#">Read more</a></p>
+      </div>
+    </div>
+
+    <div class="review-item">
+      <img class="review-avatar" src="https://picsum.photos/seed/reviewer2/100/100" alt="">
+      <div class="review-body">
+        <h5>Anushka Narayana</h5>
+        <div class="review-meta"><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span> Reviewed on: 12 Apr 2026</div>
+        <p>Just loved the way the itinerary was curated by our travel expert. Very good travel experience and the driver in Phuket was also excellent and kind. Totally loved the experience.</p>
+      </div>
+    </div>
+
+    <div class="review-item">
+      <div class="review-avatar-fallback">V</div>
+      <div class="review-body">
+        <h5>Vidhi Brahmbhatt</h5>
+        <div class="review-meta"><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span> Reviewed on: 16 Feb 2026</div>
+        <p>I recently travelled to Thailand and had the most wonderful experience, all thanks to GoYourTrip. Every single arrangement was perfectly managed from stays to transfers, everything was smooth and stress-free. <a href="#">Read more</a></p>
+      </div>
+    </div>
+
+    <div class="review-item">
+      <img class="review-avatar" src="https://picsum.photos/seed/reviewer4/100/100" alt="">
+      <div class="review-body">
+        <h5>Ar. Laya Balakrishnan</h5>
+        <div class="review-meta"><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span> Reviewed on: 21 Jan 2026</div>
+        <p>We chose GoYourTrip for our Thailand holiday to celebrate our baby's first birthday, and it was an excellent decision. The trip was thoughtfully planned and well executed, making the entire experience smooth and stress-free for us as parents. <a href="#">Read more</a></p>
+      </div>
+    </div>
+
+    <button class="btn-seemore">See More Reviews (18+)</button>
+  </div>
+</div>
+
+<div class="faq-section">
+  <h3>Frequently Asked Questions</h3>
+
+  <details open>
+    <summary>How much does a Thailand tour package from India cost?</summary>
+    <p>Thailand packages from India typically start from ₹21,000 per person for budget trips and can go up to ₹90,000+ per person for luxury holidays. The final price depends on travel season, hotel category, trip duration, and included activities. A Thailand package with flights is also available for a fully managed, hassle-free experience.</p>
+  </details>
+  <details>
+    <summary>What is the ideal duration for a Thailand trip?</summary>
+    <p>A 5-day Thailand package is the most popular choice for first-time visitors, covering Bangkok and Pattaya. A 4-night package suits travellers with limited time. Those seeking a more complete experience can opt for a 7 to 10-day itinerary covering Phuket and Krabi as well.</p>
+  </details>
+  <details>
+    <summary>Do Indians need a visa for Thailand?</summary>
+    <p>Yes, Indian citizens require a visa to visit Thailand, though visa-on-arrival and e-visa options are available. The e-visa can be applied for online, costs approximately USD 35, and is typically approved within 24–48 hours.</p>
+  </details>
+  <details>
+    <summary>Is ₹1 lakh enough for a Thailand trip?</summary>
+    <p>Yes, ₹1 lakh is typically sufficient for a comfortable 5 to 7-day Thailand trip for one person, including flights, accommodation, transfers, guided sightseeing, and meals. Couples travelling together can often stretch their budget further by sharing accommodation and transfer costs.</p>
+  </details>
+  <details>
+    <summary>What makes the best Thailand holiday packages stand out?</summary>
+    <p>The best Thailand holiday packages combine the country's core strengths: culture (temples, floating markets), nature (islands, beaches), and nightlife. The ideal package is fully customized to your travel style, paced well, and supported by expert local knowledge and 24×7 on-trip assistance.</p>
+  </details>
+</div>
+
+<div class="link-directory">
+  <div class="container">
+
+    <div class="link-group">
+      <h6>Thailand City Packages</h6>
+      <div class="link-grid">
+        <a href="#">Bangkok Tour Packages</a>
+        <a href="#">Phuket Tour Packages</a>
+        <a href="#">Pattaya Tour Packages</a>
+        <a href="#">Krabi Tour Packages</a>
+        <a href="#">Chiang Mai Tour Packages</a>
+        <a href="#">Koh Samui Tour Packages</a>
+      </div>
+    </div>
+
+    <hr class="link-divider">
+
+    <div class="link-group">
+      <h6>Packages By Departure City</h6>
+      <div class="link-grid">
+        <a href="#">Thailand Tour Packages from Bengaluru</a>
+        <a href="#">Thailand Tour Packages from Chennai</a>
+        <a href="#">Thailand Tour Packages from Delhi</a>
+        <a href="#">Thailand Tour Packages from Mumbai</a>
+        <a href="#">Thailand Tour Packages from Hyderabad</a>
+        <a href="#">Thailand Tour Packages from Trivandrum</a>
+        <a href="#">Thailand Tour Packages from Ahmedabad</a>
+        <a href="#">Thailand Tour Packages from Kochi</a>
+        <a href="#">Thailand Tour Packages from Kolkata</a>
+        <a href="#">Thailand Tour Packages from Coimbatore</a>
+        <a href="#">Thailand Tour Packages from Pune</a>
+        <a href="#">Thailand Tour Packages from Jaipur</a>
+      </div>
+    </div>
+
+    <hr class="link-divider">
+
+    <div class="link-group">
+      <h6>Packages By Theme</h6>
+      <div class="link-grid">
+        <a href="#">Thailand Honeymoon Packages</a>
+        <a href="#">Thailand Beach Packages</a>
+        <a href="#">Thailand Family Packages</a>
+        <a href="#">Thailand Luxury Packages</a>
+      </div>
+    </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="brand"><img src="resources/images/package/logo.png" alt="GoYourTrip"></div>
+      <div class="footer-tagline">Plan more. Travel better.</div>
+      <p class="footer-desc">GoYourTrip plans, books, and looks after your holiday end to end — flights, stays, and experiences in one place, backed by real people on call.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        <a href="#" aria-label="X / Twitter"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.9l-5.4-6.6L4.4 22H1.3l8.1-9.3L1 2h7.1l4.9 6.1L18.9 2zm-1.2 18h1.9L7.4 4H5.4l12.3 16z"/></svg></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Destinations</h4>
+      <a href="city-page.html">Domestic Packages</a>
+      <a href="package-listing.html">International Packages</a>
+      <a href="package-listing.html">Honeymoon Getaways</a>
+      <a href="package-listing.html">Best for Families</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="about-us.html">About Us</a>
+      <a href="#">Careers</a>
+      <a href="#">Blog</a>
+      <a href="#">Terms &amp; Conditions</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Get in touch</h4>
+      <div class="footer-contact-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <a href="tel:+919911584153">+91 99115 84153</a>
+      </div>
+      <div class="footer-contact-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+        <a href="mailto:hello@goyourtrip.com">hello@goyourtrip.com</a>
+      </div>
+      <div class="footer-contact-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-7.4 7-12a7 7 0 1 0-14 0c0 4.6 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        <span>New Delhi, India</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div>© 2026 GoYourTrip.com. All rights reserved.</div>
+    <div class="footer-bottom-links">
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Refund Policy</a>
+      <a href="#">Sitemap</a>
+    </div>
+  </div>
+</footer>
+
+      <!-- ===== Quote Popup Modal ===== -->
+      <div class="gyt-quote-popup" id="quotePopup">
+          <div class="gyt-quote-overlay"></div>
+          
+          <div class="gyt-quote-box">
+              <button type="button" class="gyt-popup-close" id="popupClose">&times;</button>
+              
+              <div class="gyt-quote-container">
+                  <!-- Left Side - Blue Section -->
+                  <div class="gyt-quote-left">
+                      <div class="gyt-logo">
+                          <img src="resources/images/package/logo.png" alt="GoYourTrip" class="gyt-logo-img">
+                      </div>
+                      
+                      <div class="gyt-features">
+                          <div class="gyt-feature">
+                              <div class="gyt-feature-icon">
+                                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                      <circle cx="12" cy="12" r="10" fill="#E11B2A"/>
+                                      <path d="M12 7v10M8 11l4-4 4 4" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                                  </svg>
+                              </div>
+                              <span>24x7 Support</span>
+                          </div>
+                          
+                          <div class="gyt-feature">
+                              <div class="gyt-feature-icon">
+                                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                      <circle cx="12" cy="12" r="10" fill="#E11B2A"/>
+                                      <path d="M12 21c-4.97 0-9-4.03-9-9 0-4.97 9-13 9-13s9 8.03 9 13c0 4.97-4.03 9-9 9z" fill="#E11B2A"/>
+                                      <path d="M12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" fill="white"/>
+                                  </svg>
+                              </div>
+                              <span>100% Personalised Trips</span>
+                          </div>
+                          
+                          <div class="gyt-feature">
+                              <div class="gyt-feature-icon">
+                                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                      <circle cx="12" cy="12" r="10" fill="#E11B2A"/>
+                                      <path d="M12 15c-1.66 0-3-1.34-3-3 0-2 3-5 3-5s3 3 3 5c0 1.66-1.34 3-3 3z" fill="white"/>
+                                      <path d="M9 16l-2 4M15 16l2 4" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                                  </svg>
+                              </div>
+                              <span>Best Prices Guaranteed</span>
+                          </div>
+                      </div>
+                      
+                      <div class="gyt-reviews">
+                          <p class="gyt-reviews-text">1000+ Happy Travelers</p>
+                      </div>
+                  </div>
+                  
+                  <!-- Right Side - Form Section -->
+                  <div class="gyt-quote-right">
+                      <h2 class="gyt-form-title">Need any help? Enter your details</h2>
+                      
+                      <form class="gyt-quote-form" id="quoteForm">
+                          <div class="gyt-form-group">
+                              <label class="gyt-label">Full Name</label>
+                              <input type="text" name="fullName" class="gyt-input" placeholder="Enter Your Full Name" required>
+                          </div>
+                          
+                          <div class="gyt-form-group">
+                              <label class="gyt-label">Phone Number</label>
+                              <div class="gyt-phone-input">
+                                  <select name="countryCode" class="gyt-country-code">
+                                      <option value="+91">+91</option>
+                                      <option value="+1">+1</option>
+                                      <option value="+44">+44</option>
+                                  </select>
+                                  <input type="tel" name="phone" class="gyt-input" placeholder="0000000000" required>
+                              </div>
+                          </div>
+                          
+                          <div class="gyt-form-group">
+                              <label class="gyt-label">Email Address</label>
+                              <input type="email" name="email" class="gyt-input" placeholder="Enter your email address" required>
+                          </div>
+                          
+                          <div class="gyt-form-group">
+                              <label class="gyt-label">Destination</label>
+                              <select name="destination" class="gyt-input gyt-select" required>
+                                  <option value="">Select Destination</option>
+                                  <option value="thailand" selected>Thailand</option>
+                                  <option value="maldives">Maldives</option>
+                                  <option value="singapore">Singapore</option>
+                                  <option value="dubai">Dubai</option>
+                                  <option value="bali">Bali</option>
+                              </select>
+                          </div>
+                          
+                          <div class="gyt-form-row">
+                              <div class="gyt-form-group">
+                                  <label class="gyt-label">Departure</label>
+                                  <select name="departure" class="gyt-input gyt-select" required>
+                                      <option value="">Departing from</option>
+                                      <option value="delhi">Delhi</option>
+                                      <option value="mumbai">Mumbai</option>
+                                      <option value="bangalore">Bangalore</option>
+                                  </select>
+                              </div>
+                              
+                              <div class="gyt-form-group">
+                                  <label class="gyt-label">Date of Travel</label>
+                                  <input type="date" name="travelDate" class="gyt-input" required>
+                              </div>
+                          </div>
+                          
+                          <div class="gyt-form-group">
+                              <label class="gyt-label">Number of Travelers</label>
+                              <input type="number" name="travelers" class="gyt-input" placeholder="Enter count of travellers" min="1" required>
+                          </div>
+                          
+                          <div class="gyt-form-group">
+                              <label class="gyt-label">Message</label>
+                              <textarea name="message" class="gyt-input gyt-textarea" placeholder="Enter message" rows="3"></textarea>
+                          </div>
+                          
+                          <button type="submit" class="gyt-submit-btn">
+                              Submit Request
+                              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                  <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                              </svg>
+                          </button>
+                      </form>
+                  </div>
+              </div>
+          </div>
+      </div>
+
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+      <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+      <script src="resources/js/main.js"></script>
+      <script src="resources/js/script.js"></script>
+  </body>
+  </html>
